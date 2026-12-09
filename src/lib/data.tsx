@@ -54,8 +54,11 @@ export const projects = [
     demo: "https://damiancosmelli.github.io/anime-web-next/",
     repo: "https://github.com/DamianCosmelli/anime-web-next",
     images: [
-      "/images/project-1.jpg",
-      "/images/project-A.jpg",
+      "/images/animeweb/aw0.png",
+      "/images/animeweb/aw1.png",
+      "/images/animeweb/aw2.png",
+      "/images/animeweb/aw3.png",
+      "/images/animeweb/aw4.png",
     ],
   },
   {
@@ -72,9 +75,9 @@ export const projects = [
   {
     id: 3,
     title: "Tracker de Postulaciones",
-    description: "Dashboard para el seguimiento de postulaciones laborales con visualizaciones interactivas y panel de estadisticas. Soprta importacion de ddatos desde archivos Excel y manejo de backups de la base de datos.",
+    description: "Dashboard para el seguimiento de postulaciones laborales con visualizaciones interactivas y panel de estadisticas. Soprta importacion de datos desde archivos Excel y manejo de backups de la base de datos.",
     tech:  ["React","Next.js", "TypeScript", "Tailwind", "SQLite", "Prisma", "Bash", "OpenCode", "Copilot"],
-    demo: "",
+    demo: "https://damiancosmelli.github.io/trackerpos/",
     repo: "https://github.com/DamianCosmelli/trackerpos",
     images: [
       "/images/project-3.jpg",

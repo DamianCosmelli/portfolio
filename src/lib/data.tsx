@@ -1,8 +1,9 @@
-import { FaReact, FaJs, FaVuejs, FaNodeJs, FaPython, FaGitAlt, FaDocker, FaAws, FaFigma } from "react-icons/fa";
-import { SiTypescript, SiTailwindcss, SiPostgresql, SiMongodb, SiExpress, SiSocketdotio, SiD3, SiTestinglibrary, 
-  SiJest, SiJira, SiNextdotjs, SiPostman, SiFastapi, SiMysql, SiDotnet, SiClaude , /*SiOpenai,*/ SiOpencode, 
-  SiGooglegemini } from "react-icons/si";
+import { FaReact, FaJs, FaVuejs, FaNodeJs, FaPython, FaGitAlt, FaDocker, FaAws, FaFigma, FaTerminal } from "react-icons/fa";
+import { SiTypescript, SiTailwindcss, SiPostgresql, SiMongodb, SiExpress, SiSocketdotio, SiD3, 
+  SiJest, SiJira, SiNextdotjs, SiPostman, SiFastapi, SiMysql, SiDotnet, SiClaude , SiOpencode, SiPrisma, SiGithubcopilot,
+  SiGooglegemini, SiVite  } from "react-icons/si";
 import { SiOpenai } from "react-icons-old/si";
+import { DiSqllite } from "react-icons/di";
 
 export const personalInfo = {
   name: "Damián",
@@ -19,65 +20,74 @@ export const personalInfo = {
 
 export const aboutContent = {
   title: "Sobre mí trayectoria",
-  content: `Soy un desarrollador passionado por crear soluciones que marquen la diferencia. 
-    Con experiencia en el desarrollo de ideas desde el inicio hasta la implementación. `,
+  content: `He construido mi experiencia profesional a través de diferentes áreas de IT, desde el aseguramiento de calidad y el desarrollo de software hasta la arquitectura de soluciones y el liderazgo técnico, adquiriendo una visión integral de los proyectos tecnológicos..
+            A lo largo de este recorrido, he participado en el diseño, desarrollo y evolución de soluciones tecnológicas para diferentes necesidades y contextos empresariales, contribuyendo a la integración de sistemas, optimización de procesos y mejora continua de productos de software..
+            He consolidado una visión que combina tecnología, arquitectura, calidad y gestión, acompañando equipos y proyectos desde el análisis de necesidades hasta la implementación de soluciones. Actualmente, enfoco mi experiencia en la creación de soluciones innovadoras, explorando nuevas tecnologías e iniciativas basadas en inteligencia artificial. `,
   timeline: [
     {
       year: "2023 - Actual",
       title: "Arquitecto de Soluciones",
       company: "",
-      description: "Desarrollo de aplicaciones web modernas con React y Node.js",
-    },
+      description: "Diseño y evolución de arquitecturas de software para soluciones empresariales. Liderazgo técnico, definición de soluciones escalables, integración de sistemas y desarrollo de aplicaciones modernas. Participación en iniciativas de innovación e implementación de tecnologías de inteligencia artificial.",
+  },
     {
       year: "2018 - 2023",
       title: "Desarrollador Full-Stack",
-      company: "Empresa Anterior",
-      description: "Implementación de interfaces de usuario responsivas y accesibles",
-    },
+      company: "",
+      description: "Diseño, desarrollo y mantenimiento de aplicaciones web y soluciones empresariales. Implementación de servicios backend, APIs e interfaces frontend, integración de sistemas y optimización de aplicaciones utilizando tecnologías modernas.",
+  },
     {
       year: "2013 - 2018",
-      title: "Especialista Testing y QA",
-      company: "Primera Empresa",
-      description: "Aprendizaje y desarrollo de proyectos web con HTML, CSS y JavaScript",
-    },
+      title: "Especialista en Testing y QA",
+      company: "",
+      description: "Participación en procesos de aseguramiento de calidad de software, análisis funcional y testing de aplicaciones. Diseño y ejecución de pruebas, identificación de defectos y colaboración con equipos de desarrollo para mejorar la calidad de los productos.",
+  },
   ],
 };
 
 export const projects = [
   {
     id: 1,
-    title: "E-commerce Platform",
-    description: "Plataforma de comercio electrónico con panel de administración, pasarela de pagos y gestión de inventario.",
-    tech: ["Next.js", "TypeScript", "Tailwind", "PostgreSQL"],
-    demo: "http://demo.com",
-    repo: "https://github.com",
-    image: "/images/project-1.jpg",
+    title: "Anime Web",
+    description: "Aplicación web estática para explorar anime: emisiones actuales, temporadas, búsqueda y ranking histórico. Construida con Next.js 16 y la API GraphQL de AniList, y publicada en GitHub Pages.",
+    tech: ["React","Next.js", "TypeScript", "Tailwind", "Bash", "OpenCode"],
+    demo: "https://damiancosmelli.github.io/anime-web-next/",
+    repo: "https://github.com/DamianCosmelli/anime-web-next",
+    images: [
+      "/images/project-1.jpg",
+      "/images/project-A.jpg",
+    ],
   },
   {
     id: 2,
-    title: "Task Management App",
-    description: "Aplicación de gestión de tareas con Kanban board, colaboración en tiempo real y notificaciones.",
-    tech: ["React", "Node.js", "Socket.io", "MongoDB"],
-    demo: "https://demo.com",
-    repo: "https://github.com",
-    image: "/images/project-2.jpg",
+    title: "Clinic Health Manager",
+    description: "Plataforma Web para la gestión integral de una clínica médica. Principales funciones: gestión de pacientes, citas y registros médicos.",
+    tech: ["React","Next.js", "TypeScript", "Tailwind", ".NET", "MySQL", "Bash", "OpenCode", "Copilot"],
+    demo: "",
+    repo: "https://github.com/DamianCosmelli/clinichm",
+    images: [
+      "/images/project-2.jpg",
+    ],
   },
   {
     id: 3,
-    title: "Weather Dashboard",
-    description: "Dashboard de clima con visualizaciones interactivas, previsiones de 7 días y alertas personalizadas.",
-    tech: ["Vue.js", "D3.js", "JavaScript"],
-    demo: "https://demo.com",
-    repo: "https://github.com",
-    image: "/images/project-3.jpg",
+    title: "Tracker de Postulaciones",
+    description: "Dashboard para el seguimiento de postulaciones laborales con visualizaciones interactivas y panel de estadisticas. Soprta importacion de ddatos desde archivos Excel y manejo de backups de la base de datos.",
+    tech:  ["React","Next.js", "TypeScript", "Tailwind", "SQLite", "Prisma", "Bash", "OpenCode", "Copilot"],
+    demo: "",
+    repo: "https://github.com/DamianCosmelli/trackerpos",
+    images: [
+      "/images/project-3.jpg",
+      "/images/project-As.jpg",
+    ],
   },
 ];
 
 export const skills = {
-  frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+  frontend: ["React", "Next.js", "TypeScript", "Vite", "Tailwind CSS"],
   backend: ["Node.js", "Express", ".NET", "PostgreSQL", "MySQL", "Python","FastAPI"],
-  tools: ["Git", "Docker", "AWS", "Figma","CI/CD", "Testing", "Jira", "Postman"],
-  ia: ["Claude", "OpenAI", "OpenCode", "Gemini"],
+  tools: ["Git", "Docker", "AWS", "Figma","CI/CD", "Jest", "Jira", "Postman"],
+  ia: ["Claude", "OpenAI", "OpenCode", "Gemini" , "Copilot"],
 };
 
 export const skillIcons: Record<string, React.ReactNode> = {
@@ -104,14 +114,17 @@ export const skillIcons: Record<string, React.ReactNode> = {
   "Gemini": <SiGooglegemini className="w-4 h-4" />,
   "Socket.io": <SiSocketdotio className="w-4 h-4" />,
   "D3.js": <SiD3 className="w-4 h-4" />,
-  "Testing": <SiTestinglibrary className="w-4 h-4" />,
   "Jest": <SiJest className="w-4 h-4" />,
   "CI/CD": <FaGitAlt className="w-4 h-4" />,
   "Jira": <SiJira className="w-4 h-4" />,
   "Postman": <SiPostman className="w-4 h-4" />,
   "FastAPI": <SiFastapi className="w-4 h-4" />,
   ".NET": <SiDotnet className="w-4 h-4" />,
-
+  "Bash": <FaTerminal className="w-4 h-4" />,
+  "SQLite": <DiSqllite className="w-4 h-4" />,
+  "Prisma": <SiPrisma className="w-4 h-4" />,
+  "Copilot": <SiGithubcopilot className="w-4 h-4" />,
+  "Vite": <SiVite className="w-4 h-4" />,
 };
 
 export const contactContent = {

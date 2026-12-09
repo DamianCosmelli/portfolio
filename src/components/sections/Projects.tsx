@@ -257,6 +257,8 @@ export default function Projects() {
                     href={project.demo}
                     variant="primary"
                     className="text-sm py-2 px-4"
+                    target="_blank"
+                    rel="noopener noreferrer"
                   >
                     <ArrowUpRight className="w-4 h-4 mr-1" />
                     Demo
@@ -265,6 +267,8 @@ export default function Projects() {
                     href={project.repo}
                     variant="outline"
                     className="text-sm py-2 px-4"
+                    target="_blank"
+                    rel="noopener noreferrer"
                   >
                     <Code2 className="w-4 h-4 mr-1" />
                     Código

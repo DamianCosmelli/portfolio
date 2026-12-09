@@ -9,6 +9,8 @@ interface ButtonProps {
   href?: string;
   onClick?: () => void;
   className?: string;
+  target?: "_blank" | "_self" | "_parent" | "_top";
+  rel?: string;
 }
 
 export default function Button({
@@ -17,6 +19,8 @@ export default function Button({
   href,
   onClick,
   className = "",
+  target,
+  rel,
 }: ButtonProps) {
   const baseStyles =
     "inline-flex items-center justify-center px-6 py-3 rounded-full font-medium transition-all duration-300";
@@ -39,6 +43,8 @@ export default function Button({
     return (
       <motion.a
         href={href}
+        target={target}
+        rel={rel}
         className={`${baseStyles} ${variants[variant]} ${className}`}
         {...motionProps}
       >

@@ -29,7 +29,7 @@ export default function About() {
                * se debe agregar un salto de línea después del punto para que cada oración aparezca en una línea separada. 
                */}
               {aboutContent.content.split("..").map((sentence, index, sentences) => (
-            <span key={index} className="block">
+            <span key={index} className="block p-2">
               {sentence}
               {index < sentences.length - 1 && "."}
             </span>
@@ -53,11 +53,16 @@ export default function About() {
                 </div>
                 <h3 className="text-zinc-100 font-semibold">{item.title}</h3>
                 <p className="text-zinc-500 text-sm">{item.company}</p>
-                <p className="text-zinc-400 text-sm mt-2">{item.description}</p>
+                <p className="text-zinc-400 text-sm mt-2">{item.description.split("..").map((sentence, index, sentences) => (
+                    <span key={index} className="block">
+                    {sentence}
+                    {index < sentences.length - 1 && "."}
+                    </span>
+                  ))}</p>
               </Card>
             ))}
           </motion.div>
-        </div>
+        </div> 
       </div>
     </section>
   );

@@ -16,7 +16,7 @@ export default function Hero() {
         transition={{ duration: 0.8, ease: "easeOut" }}
       >
         <motion.p
-          className="text-cyan-400 font-medium mb-4"
+          className="text-cyan-400 font-mesium mb-4 text-2xl md:text-3xl"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.2 }}
@@ -25,7 +25,7 @@ export default function Hero() {
         </motion.p>
 
         <motion.h1
-          className="text-5xl md:text-7xl font-bold text-zinc-50 mb-6"
+          className="text-4xl md:text-6xl font-bold text-zinc-50 mb-6"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.3 }}

@@ -36,11 +36,11 @@ export default function Contact() {
           viewport={{ once: true }}
           transition={{ delay: 0.2 }}
         >
-          <Button href={personalInfo.linkedin} variant="outline">
+          <Button href={personalInfo.linkedin} variant="outline" target="_blank" rel="noopener noreferrer">
             <FaLinkedin className="w-5 h-5 mr-2" />
             LinkedIn
           </Button>
-          <Button href={personalInfo.github} variant="outline">
+          <Button href={personalInfo.github} variant="outline" target="_blank" rel="noopener noreferrer">
             <FaGithub className="w-5 h-5 mr-2" />
             GitHub
           </Button>

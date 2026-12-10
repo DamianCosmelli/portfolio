@@ -80,8 +80,14 @@ export const projects = [
     demo: "https://damiancosmelli.github.io/trackerpos/",
     repo: "https://github.com/DamianCosmelli/trackerpos",
     images: [
-      "/images/project-3.jpg",
-      "/images/project-As.jpg",
+      "/images/trackerpos/tpos0.png",
+      "/images/trackerpos/tpos1.png",
+      "/images/trackerpos/tpos2.png",
+      "/images/trackerpos/tpos3.png",
+      "/images/trackerpos/tpos4.png",
+      "/images/trackerpos/tpos5.png",
+      "/images/trackerpos/tpos6.png",
+      "/images/trackerpos/tpos7.png",
     ],
   },
 ];

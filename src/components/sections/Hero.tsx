@@ -94,6 +94,7 @@ export default function Hero() {
                   src={personalInfo.image}
                   alt={personalInfo.name}
                   fill
+                  sizes="320px"
                   className="object-cover"
                   priority
                 />

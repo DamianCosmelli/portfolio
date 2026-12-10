@@ -75,7 +75,7 @@ export const projects = [
   {
     id: 3,
     title: "Tracker de Postulaciones",
-    description: "Dashboard para el seguimiento de postulaciones laborales con visualizaciones interactivas y panel de estadisticas. Soprta importacion de datos desde archivos Excel y manejo de backups de la base de datos.",
+    description: "Dashboard para el seguimiento de postulaciones laborales con visualizaciones interactivas y panel de estadisticas. Soporta importacion de datos desde archivos Excel y manejo de backups de la base de datos.",
     tech:  ["React","Next.js", "TypeScript", "Tailwind", "SQLite", "Prisma", "Bash", "OpenCode", "Copilot"],
     demo: "https://damiancosmelli.github.io/trackerpos/",
     repo: "https://github.com/DamianCosmelli/trackerpos",

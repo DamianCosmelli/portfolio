@@ -1,7 +1,7 @@
 import { FaReact, FaJs, FaVuejs, FaNodeJs, FaPython, FaGitAlt, FaDocker, FaAws, FaFigma, FaTerminal } from "react-icons/fa";
 import { SiTypescript, SiTailwindcss, SiPostgresql, SiMongodb, SiExpress, SiSocketdotio, SiD3, 
   SiJest, SiJira, SiNextdotjs, SiPostman, SiFastapi, SiMysql, SiDotnet, SiClaude , SiOpencode, SiPrisma, SiGithubcopilot,
-  SiGooglegemini, SiVite  } from "react-icons/si";
+  SiGooglegemini, SiVite, SiOpensourceinitiative  } from "react-icons/si";
 import { SiOpenai } from "react-icons-old/si";
 import { DiSqllite } from "react-icons/di";
 
@@ -49,7 +49,8 @@ export const projects = [
   {
     id: 1,
     title: "Anime Web",
-    description: "Aplicación web estática para explorar anime: emisiones actuales, temporadas, búsqueda y ranking histórico. Construida con Next.js 16 y la API GraphQL de AniList, y publicada en GitHub Pages.",
+    description: `Aplicación web estática para explorar anime: emisiones actuales, temporadas, búsqueda y ranking 
+                  histórico. Construida con Next.js 16 y la API GraphQL de AniList, y publicada en GitHub Pages.`,
     tech: ["React","Next.js", "TypeScript", "Tailwind", "Bash", "OpenCode"],
     demo: "https://damiancosmelli.github.io/anime-web-next/",
     repo: "https://github.com/DamianCosmelli/anime-web-next",
@@ -64,7 +65,8 @@ export const projects = [
   {
     id: 2,
     title: "Clinic Health Manager",
-    description: "Plataforma Web para la gestión integral de una clínica médica. Principales funciones: gestión de pacientes, citas y registros médicos.",
+    description: `Plataforma Web para la gestión integral de una clínica médica. Principales funciones: 
+                  gestión de pacientes, citas y registros médicos.` ,
     tech: ["React","Next.js", "TypeScript", "Tailwind", ".NET", "MySQL", "Bash", "OpenCode", "Copilot"],
     demo: "",
     repo: "https://github.com/DamianCosmelli/clinichm",
@@ -75,7 +77,9 @@ export const projects = [
   {
     id: 3,
     title: "Tracker de Postulaciones",
-    description: "Dashboard para el seguimiento de postulaciones laborales con visualizaciones interactivas y panel de estadisticas. Soporta importacion de datos desde archivos Excel y manejo de backups de la base de datos.",
+    description: `Dashboard para el seguimiento de postulaciones laborales con visualizaciones interactivas y 
+                  panel de estadisticas. Soporta importacion de datos desde archivos Excel y manejo de backups 
+                  de la base de datos.`,
     tech:  ["React","Next.js", "TypeScript", "Tailwind", "SQLite", "Prisma", "Bash", "OpenCode", "Copilot"],
     demo: "https://damiancosmelli.github.io/trackerpos/",
     repo: "https://github.com/DamianCosmelli/trackerpos",
@@ -88,6 +92,24 @@ export const projects = [
       "/images/trackerpos/tpos5.png",
       "/images/trackerpos/tpos6.png",
       "/images/trackerpos/tpos7.png",
+    ],
+  },
+  {
+    id: 4,
+    title: "Document AI Assistant",
+    description: `Plataforma de procesamiento y consulta inteligente de documentos mediante IA..
+                  Una solución basada en arquitectura RAG que permite procesar documentos, extraer y organizar 
+                  su contenido, realizar búsquedas semánticas e híbridas, interactuar mediante lenguaje natural 
+                  y generar informes con información contextualizada y referencias a las fuentes.`,
+    tech:  ["Python", "FastAPI","PostgreSQL", "Docker", "OpenSource", "OpenCode"],
+    demo: "",
+    repo: "https://github.com/DamianCosmelli/docasistant",
+    images: [
+      "/images/rag/rag0.png",
+      "/images/rag/rag1.png",
+      "/images/rag/rag2.png",
+      "/images/rag/rag4.png",
+      "/images/rag/rag5.png",
     ],
   },
 ];
@@ -134,6 +156,7 @@ export const skillIcons: Record<string, React.ReactNode> = {
   "Prisma": <SiPrisma className="w-4 h-4" />,
   "Copilot": <SiGithubcopilot className="w-4 h-4" />,
   "Vite": <SiVite className="w-4 h-4" />,
+  "OpenSource": <SiOpensourceinitiative className="w-4 h-4" />,
 };
 
 export const contactContent = {

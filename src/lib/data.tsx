@@ -20,27 +20,35 @@ export const personalInfo = {
 
 export const aboutContent = {
   title: "Sobre mí trayectoria",
-  content: `He construido mi experiencia profesional a través de diferentes áreas de IT, desde el aseguramiento de calidad y el desarrollo de software hasta la arquitectura de soluciones y el liderazgo técnico, adquiriendo una visión integral de los proyectos tecnológicos..
-            A lo largo de este recorrido, he participado en el diseño, desarrollo y evolución de soluciones tecnológicas para diferentes necesidades y contextos empresariales, contribuyendo a la integración de sistemas, optimización de procesos y mejora continua de productos de software..
-            He consolidado una visión que combina tecnología, arquitectura, calidad y gestión, acompañando equipos y proyectos desde el análisis de necesidades hasta la implementación de soluciones. Actualmente, enfoco mi experiencia en la creación de soluciones innovadoras, explorando nuevas tecnologías e iniciativas basadas en inteligencia artificial. `,
+  content: `He construido mi experiencia profesional a través de diferentes áreas de IT, desde el aseguramiento de calidad y el desarrollo de software hasta 
+            la arquitectura de soluciones y el liderazgo técnico, adquiriendo una visión integral de los proyectos tecnológicos..
+            A lo largo de este recorrido, he participado en el diseño, desarrollo y evolución de soluciones tecnológicas para diferentes necesidades y contextos 
+            empresariales, contribuyendo a la integración de sistemas, optimización de procesos y mejora continua de productos de software..
+            He consolidado una visión que combina tecnología, arquitectura, calidad y gestión, acompañando equipos y proyectos desde el análisis de necesidades 
+            hasta la implementación de soluciones. Actualmente, enfoco mi experiencia en la creación de soluciones innovadoras, explorando nuevas tecnologías 
+            e iniciativas basadas en inteligencia artificial. `,
   timeline: [
     {
-      year: "2023 - Actual",
+      year: "2022 - Actual",
       title: "Arquitecto de Soluciones",
       company: "",
-      description: "Diseño y evolución de arquitecturas de software para soluciones empresariales. Liderazgo técnico, definición de soluciones escalables, integración de sistemas y desarrollo de aplicaciones modernas. Participación en iniciativas de innovación e implementación de tecnologías de inteligencia artificial.",
+      description: `Diseño y evolución de arquitecturas de software para soluciones empresariales. Liderazgo técnico, definición de soluciones escalables, 
+                    integración de sistemas y desarrollo de aplicaciones modernas. Participación en iniciativas de innovación e implementación de tecnologías 
+                    de inteligencia artificial.`,
   },
     {
-      year: "2018 - 2023",
+      year: "2018 - 2022",
       title: "Desarrollador Full-Stack",
       company: "",
-      description: "Diseño, desarrollo y mantenimiento de aplicaciones web y soluciones empresariales. Implementación de servicios backend, APIs e interfaces frontend, integración de sistemas y optimización de aplicaciones utilizando tecnologías modernas.",
+      description: `Diseño, desarrollo y mantenimiento de aplicaciones web y soluciones empresariales. Implementación de servicios backend, APIs e interfaces 
+                    frontend, integración de sistemas y optimización de aplicaciones utilizando tecnologías modernas.`,
   },
     {
       year: "2013 - 2018",
       title: "Especialista en Testing y QA",
       company: "",
-      description: "Participación en procesos de aseguramiento de calidad de software, análisis funcional y testing de aplicaciones. Diseño y ejecución de pruebas, identificación de defectos y colaboración con equipos de desarrollo para mejorar la calidad de los productos.",
+      description: `Participación en procesos de aseguramiento de calidad de software, análisis funcional y testing de aplicaciones. Diseño y ejecución de pruebas, 
+                    identificación de defectos y colaboración con equipos de desarrollo para mejorar la calidad de los productos.`,
   },
   ],
 };
@@ -65,13 +73,21 @@ export const projects = [
   {
     id: 2,
     title: "Clinic Health Manager",
-    description: `Plataforma Web para la gestión integral de una clínica médica. Principales funciones: 
+    description: `Plataforma Web para la gestión integral de una clínica médica.. Principales funciones: 
                   gestión de pacientes, citas y registros médicos.` ,
     tech: ["React","Next.js", "TypeScript", "Tailwind", ".NET", "MySQL", "Bash", "OpenCode", "Copilot"],
     demo: "",
     repo: "https://github.com/DamianCosmelli/clinichm",
     images: [
-      "/images/project-2.jpg",
+      "/images/chm/chm1.png",
+      "/images/chm/chm2.png",
+      "/images/chm/chm3.png",
+      "/images/chm/chm4.png",
+      "/images/chm/chm5.png",
+      "/images/chm/chm6.png",
+      "/images/chm/chm7.png",
+      "/images/chm/chm8.png",
+      "/images/chm/chm9.png",
     ],
   },
   {

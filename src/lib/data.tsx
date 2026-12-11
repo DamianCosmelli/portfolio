@@ -133,7 +133,7 @@ export const projects = [
 export const skills = {
   frontend: ["React", "Next.js", "TypeScript", "Vite", "Tailwind CSS"],
   backend: ["Node.js", "Express", ".NET", "PostgreSQL", "MySQL", "Python","FastAPI"],
-  tools: ["Git", "Docker", "AWS", "Figma","CI/CD", "Jest", "Jira", "Postman"],
+  tools: ["Git", "Docker", "AWS", "Figma","CI/CD", "GitHub Actions", "Jira", "Postman"],
   ia: ["Claude", "OpenAI", "OpenCode", "Gemini" , "Copilot"],
 };
 

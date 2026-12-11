@@ -1,7 +1,7 @@
 import { FaReact, FaJs, FaVuejs, FaNodeJs, FaPython, FaGitAlt, FaDocker, FaAws, FaFigma, FaTerminal } from "react-icons/fa";
 import { SiTypescript, SiTailwindcss, SiPostgresql, SiMongodb, SiExpress, SiSocketdotio, SiD3, 
   SiJest, SiJira, SiNextdotjs, SiPostman, SiFastapi, SiMysql, SiDotnet, SiClaude , SiOpencode, SiPrisma, SiGithubcopilot,
-  SiGooglegemini, SiVite, SiOpensourceinitiative  } from "react-icons/si";
+  SiGooglegemini, SiVite, SiOpensourceinitiative , SiGithubactions } from "react-icons/si";
 import { SiOpenai } from "react-icons-old/si";
 import { DiSqllite } from "react-icons/di";
 
@@ -57,9 +57,9 @@ export const projects = [
   {
     id: 1,
     title: "Anime Web",
-    description: `Aplicación web estática para explorar anime: emisiones actuales, temporadas, búsqueda y ranking 
-                  histórico. Construida con Next.js 16 y la API GraphQL de AniList, y publicada en GitHub Pages.`,
-    tech: ["React","Next.js", "TypeScript", "Tailwind", "Bash", "OpenCode"],
+    description: `Aplicación web de catalogo de anime: emisiones actuales, temporadas, búsqueda y top ranking. 
+                  Construida con Next.js y la API GraphQL de AniList.. Publicada en GitHub Pages mediante GitHub Actions.`,
+    tech: ["React","Next.js", "TypeScript", "Tailwind", "Bash","GitHub Actions", "OpenCode"],
     demo: "https://damiancosmelli.github.io/anime-web-next/",
     repo: "https://github.com/DamianCosmelli/anime-web-next",
     images: [
@@ -73,9 +73,9 @@ export const projects = [
   {
     id: 2,
     title: "Clinic Health Manager",
-    description: `Plataforma Web para la gestión integral de una clínica médica.. Principales funciones: 
-                  gestión de pacientes, citas y registros médicos.` ,
-    tech: ["React","Next.js", "TypeScript", "Tailwind", ".NET", "MySQL", "Bash", "OpenCode", "Copilot"],
+    description: `Plataforma Web para la gestión de una clínica médica.. Principales funciones: 
+                  gestión de pacientes, reservas de turnos, registro de recepciónm, registros de caja, estadisticas de pacientes y turnos.` ,
+    tech: ["React","Next.js", "TypeScript", "Tailwind", ".NET", "MySQL", "Bash",  "Docker", "OpenCode", "Copilot"],
     demo: "",
     repo: "https://github.com/DamianCosmelli/clinichm",
     images: [
@@ -96,7 +96,7 @@ export const projects = [
     description: `Dashboard para el seguimiento de postulaciones laborales con visualizaciones interactivas y 
                   panel de estadisticas. Soporta importacion de datos desde archivos Excel y manejo de backups 
                   de la base de datos.`,
-    tech:  ["React","Next.js", "TypeScript", "Tailwind", "SQLite", "Prisma", "Bash", "OpenCode", "Copilot"],
+    tech:  ["React","Next.js", "TypeScript", "Tailwind", "SQLite", "Prisma", "Bash","GitHub Actions", "OpenCode", "Copilot"],
     demo: "https://damiancosmelli.github.io/trackerpos/",
     repo: "https://github.com/DamianCosmelli/trackerpos",
     images: [
@@ -173,6 +173,7 @@ export const skillIcons: Record<string, React.ReactNode> = {
   "Copilot": <SiGithubcopilot className="w-4 h-4" />,
   "Vite": <SiVite className="w-4 h-4" />,
   "OpenSource": <SiOpensourceinitiative className="w-4 h-4" />,
+  "GitHub Actions": <SiGithubactions className="w-4 h-4" />,
 };
 
 export const contactContent = {

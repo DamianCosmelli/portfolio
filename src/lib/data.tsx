@@ -5,6 +5,8 @@ import { SiTypescript, SiTailwindcss, SiPostgresql, SiMongodb, SiExpress, SiSock
 import { SiOpenai } from "react-icons-old/si";
 import { DiSqllite } from "react-icons/di";
 
+const basePath = "/portfolio";
+
 export const personalInfo = {
   name: "Damián",
   role: "Solutions Architect | Full-Stack Developer",
@@ -15,7 +17,7 @@ export const personalInfo = {
 
   linkedin: "https://www.linkedin.com/in/damiancosmelli/",
   location: "Buenos Aires, Argentina",
-  image: "/images/profile.png",
+  image: `${basePath}/images/profile.png`,
 };
 
 export const aboutContent = {
@@ -63,11 +65,11 @@ export const projects = [
     demo: "https://damiancosmelli.github.io/anime-web-next/",
     repo: "https://github.com/DamianCosmelli/anime-web-next",
     images: [
-      "/images/animeweb/aw0.png",
-      "/images/animeweb/aw1.png",
-      "/images/animeweb/aw2.png",
-      "/images/animeweb/aw3.png",
-      "/images/animeweb/aw4.png",
+      `${basePath}/images/animeweb/aw0.png`,
+      `${basePath}/images/animeweb/aw1.png`,
+      `${basePath}/images/animeweb/aw2.png`,
+      `${basePath}/images/animeweb/aw3.png`,
+      `${basePath}/images/animeweb/aw4.png`,
     ],
   },
   {
@@ -79,15 +81,15 @@ export const projects = [
     demo: "",
     repo: "https://github.com/DamianCosmelli/clinichm",
     images: [
-      "/images/chm/chm1.png",
-      "/images/chm/chm2.png",
-      "/images/chm/chm3.png",
-      "/images/chm/chm4.png",
-      "/images/chm/chm5.png",
-      "/images/chm/chm6.png",
-      "/images/chm/chm7.png",
-      "/images/chm/chm8.png",
-      "/images/chm/chm9.png",
+      `${basePath}/images/chm/chm1.png`,
+      `${basePath}/images/chm/chm2.png`,
+      `${basePath}/images/chm/chm3.png`,
+      `${basePath}/images/chm/chm4.png`,
+      `${basePath}/images/chm/chm5.png`,
+      `${basePath}/images/chm/chm6.png`,
+      `${basePath}/images/chm/chm7.png`,
+      `${basePath}/images/chm/chm8.png`,
+      `${basePath}/images/chm/chm9.png`,
     ],
   },
   {
@@ -100,14 +102,14 @@ export const projects = [
     demo: "https://damiancosmelli.github.io/trackerpos/",
     repo: "https://github.com/DamianCosmelli/trackerpos",
     images: [
-      "/images/trackerpos/tpos0.png",
-      "/images/trackerpos/tpos1.png",
-      "/images/trackerpos/tpos2.png",
-      "/images/trackerpos/tpos3.png",
-      "/images/trackerpos/tpos4.png",
-      "/images/trackerpos/tpos5.png",
-      "/images/trackerpos/tpos6.png",
-      "/images/trackerpos/tpos7.png",
+      `${basePath}/images/trackerpos/tpos0.png`,
+      `${basePath}/images/trackerpos/tpos1.png`,
+      `${basePath}/images/trackerpos/tpos2.png`,
+      `${basePath}/images/trackerpos/tpos3.png`,
+      `${basePath}/images/trackerpos/tpos4.png`,
+      `${basePath}/images/trackerpos/tpos5.png`,
+      `${basePath}/images/trackerpos/tpos6.png`,
+      `${basePath}/images/trackerpos/tpos7.png`,
     ],
   },
   {
@@ -121,11 +123,11 @@ export const projects = [
     demo: "",
     repo: "https://github.com/DamianCosmelli/docasistant",
     images: [
-      "/images/rag/rag0.png",
-      "/images/rag/rag1.png",
-      "/images/rag/rag2.png",
-      "/images/rag/rag4.png",
-      "/images/rag/rag5.png",
+      `${basePath}/images/rag/rag0.png`,
+      `${basePath}/images/rag/rag1.png`,
+      `${basePath}/images/rag/rag2.png`,
+      `${basePath}/images/rag/rag4.png`,
+      `${basePath}/images/rag/rag5.png`,
     ],
   },
 ];

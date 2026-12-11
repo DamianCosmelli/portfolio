@@ -75,8 +75,9 @@ export const projects = [
   {
     id: 2,
     title: "Clinic Health Manager",
-    description: `Plataforma Web para la gestión de una clínica médica.. Principales funciones: 
-                  gestión de pacientes, reservas de turnos, registro de recepciónm, registros de caja, estadisticas de pacientes y turnos.` ,
+    description: `Plataforma Web para la gestión de clínica médica.. Principales funciones: 
+                  gestión de pacientes, reservas de turnos, registro de recepción pacientes, registros de movimientos de caja, 
+                  estadisticas de pacientes y turnos.` ,
     tech: ["React","Next.js", "TypeScript", "Tailwind", ".NET", "MySQL", "Bash",  "Docker", "OpenCode", "Copilot"],
     demo: "",
     repo: "https://github.com/DamianCosmelli/clinichm",

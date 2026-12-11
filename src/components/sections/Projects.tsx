@@ -141,14 +141,19 @@ function ProjectImages({
               onClick={(event) => event.stopPropagation()}
               className="relative w-full max-w-6xl h-[80vh]"
             >
-              <button
-                type="button"
-                onClick={() => setIsModalOpen(false)}
-                aria-label="Cerrar vista ampliada"
-                className="absolute -top-12 right-0 z-20 w-10 h-10 rounded-full bg-zinc-900 text-white flex items-center justify-center hover:bg-zinc-800 transition-colors"
-              >
-                <X className="w-5 h-5" />
-              </button>
+              <div className="absolute -top-12 inset-x-0 z-20 flex items-center justify-between gap-4">
+                <h3 className="min-w-0 truncate text-lg md:text-xl font-semibold text-zinc-100">
+                  {title}
+                </h3>
+                <button
+                  type="button"
+                  onClick={() => setIsModalOpen(false)}
+                  aria-label="Cerrar vista ampliada"
+                  className="shrink-0 w-10 h-10 rounded-full bg-zinc-900 text-white flex items-center justify-center hover:bg-zinc-800 transition-colors"
+                >
+                  <X className="w-5 h-5" />
+                </button>
+              </div>
 
               <AnimatePresence mode="wait">
                 <motion.div

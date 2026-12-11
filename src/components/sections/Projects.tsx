@@ -238,7 +238,12 @@ export default function Projects() {
                   {project.title}
                 </h3>
                 <p className="text-zinc-400 mb-4 flex-grow">
-                  {project.description}
+                  {project.description.split("..").map((sentence, index, sentences) => (
+                    <span key={index} className="block">
+                      {sentence}
+                      {index < sentences.length - 1 && "."}
+                    </span>
+            ))}
                 </p>
                 <div className="flex flex-wrap gap-2 mb-4">
                   {project.tech.map((tech) => (
